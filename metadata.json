@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Kế hoạch & Hồ sơ Nội bộ",
+  "description": "Hệ thống quản lý kế hoạch công tác, theo dõi tiến độ xử lý hồ sơ và xuất báo cáo tổng hợp theo đơn vị/phòng ban.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
